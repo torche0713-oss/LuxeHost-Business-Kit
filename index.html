@@ -9,7 +9,7 @@
     * { margin: 0; padding: 0; box-sizing: border-box; }
     body {
       font-family: 'Inter', sans-serif;
-      background: #0F2F2A;
+      background: radial-gradient(ellipse at center, #2A5A50 0%, #1a5a50 30%, #0F2F2A 60%, #081F1B 100%);
       color: #ffffff;
       line-height: 1.6;
     }
@@ -55,6 +55,7 @@
       padding: 24px;
       margin: 30px 0;
       text-align: center;
+      box-shadow: 0 8px 32px rgba(0,0,0,0.3);
     }
     .hook-box h2 {
       font-size: 24px;
@@ -77,6 +78,8 @@
       border-radius: 12px;
       padding: 20px;
       text-align: center;
+      box-shadow: 0 8px 32px rgba(0,0,0,0.3);
+      border: 1px solid rgba(255,255,255,0.05);
     }
     .stat-number {
       font-size: 32px;
@@ -102,6 +105,7 @@
       background: rgba(255,255,255,0.05);
       border-radius: 12px;
       border-left: 4px solid #C8A96A;
+      box-shadow: 0 8px 32px rgba(0,0,0,0.3);
     }
     .included-item .icon {
       font-size: 28px;
@@ -124,6 +128,7 @@
       padding: 24px;
       margin: 30px 0;
       text-align: center;
+      box-shadow: 0 8px 32px rgba(0,0,0,0.3);
     }
     .price-section h2 {
       color: #C8A96A;
@@ -163,6 +168,7 @@
       padding: 20px;
       margin: 20px 0;
       text-align: center;
+      box-shadow: 0 8px 32px rgba(0,0,0,0.3);
     }
     .gcash-details .number {
       font-size: 24px;
@@ -187,6 +193,8 @@
       padding: 16px;
       background: rgba(255,255,255,0.03);
       border-radius: 12px;
+      box-shadow: 0 8px 32px rgba(0,0,0,0.3);
+      border: 1px solid rgba(255,255,255,0.05);
     }
     .step-num {
       width: 36px;
@@ -218,6 +226,7 @@
       padding: 24px;
       margin: 20px 0;
       border-left: 4px solid #C8A96A;
+      box-shadow: 0 8px 32px rgba(0,0,0,0.3);
     }
     .value-prop h3 {
       font-size: 20px;
@@ -234,6 +243,7 @@
       padding: 24px;
       margin: 30px 0;
       border: 1px solid rgba(200, 169, 106, 0.3);
+      box-shadow: 0 8px 32px rgba(0,0,0,0.3);
     }
     .testimonial p {
       font-style: italic;
@@ -426,21 +436,29 @@
       <div class="step">
         <div class="step-num">2</div>
         <div class="step-text">
-          Pindutin ang "Submit Payment" button sa baba
-          <small>Mapupunta ka sa Google Form</small>
+          Magbayad muna ng ₱399 via GCash
+          <small>Send to <strong>0999 883 0291</strong>. Take a screenshot ng receipt pagkatapos.</small>
         </div>
       </div>
 
       <div class="step">
         <div class="step-num">3</div>
         <div class="step-text">
-          Fill up ang form
-          <small>Ilagay ang pangalan, GCash reference number, at screenshot ng payment</small>
+          Click ang "CLICK TO SUBMIT PAYMENT PROOF HERE" button sa baba
+          <small>Mapupunta ka sa Google Form</small>
         </div>
       </div>
 
       <div class="step">
         <div class="step-num">4</div>
+        <div class="step-text">
+          Fill up ang form
+          <small>Ilagay ang pangalan, GCash reference number, at i-upload ang screenshot ng payment</small>
+        </div>
+      </div>
+
+      <div class="step">
+        <div class="step-num">5</div>
         <div class="step-text">
           Hintayin ang email
           <small>Within 10 minutes, matatanggap mo na ang lahat ng files</small>
@@ -448,7 +466,7 @@
       </div>
 
       <div class="step">
-        <div class="step-num">5</div>
+        <div class="step-num">6</div>
         <div class="step-text">
           Simulan na ang pagbenta
           <small>Upload mo ang files sa iyong sariling GitHub o Gumroad. Gamitin ang ready posts para mag-market.</small>
@@ -458,8 +476,10 @@
 
     <div class="cta-section">
       <h2 style="color: #C8A96A; margin-bottom: 20px; font-family: 'Playfair Display', Georgia, serif;">Ready to Start?</h2>
-      <a href="[CREATE NEW GOOGLE FORM FOR BUSINESS KIT AND PASTE LINK HERE]" class="gcash-btn" target="_blank">Submit Payment</a>
-      <p style="color: #A8C3B0; margin-top: 16px; font-size: 14px;">Magbayad muna sa GCash: <strong>0999 883 0291</strong> • ₱399</p>
+      <p style="color: #A8C3B0; margin-bottom: 16px; font-size: 15px;">📌 Step 1: Pay ₱399 to <strong>0999 883 0291</strong> via GCash. Take a screenshot of your receipt.</p>
+      <p style="color: #A8C3B0; margin-bottom: 20px; font-size: 15px;">📌 Step 2: Click the button below to submit your payment proof.</p>
+      <a href="https://docs.google.com/forms/d/e/1FAIpQLSf7Q2f6pAx0dYAWF05xAwkz6o96DioQ4bTfKsDYZUzIV02rAA/viewform?usp=publish-editor" class="gcash-btn" target="_blank">CLICK TO SUBMIT PAYMENT PROOF HERE</a>
+      <p style="color: #A8C3B0; margin-top: 16px; font-size: 14px;">GCash: <strong>0999 883 0291</strong> • ₱399</p>
     </div>
 
     <div class="testimonial">
@@ -473,8 +493,10 @@
     </div>
 
     <div class="cta-section" style="margin-top: 40px;">
-      <a href="[CREATE NEW GOOGLE FORM FOR BUSINESS KIT AND PASTE LINK HERE]" class="gcash-btn" target="_blank">Submit Payment — ₱399</a>
-      <p style="color: #A8C3B0; margin-top: 16px; font-size: 14px;">GCash: 0999 883 0291 • Get instant access after verification</p>
+      <p style="color: #ffffff; margin-bottom: 16px; font-size: 16px; font-weight: 600;">✅ Pay via GCash muna: <strong>0999 883 0291</strong> — ₱399</p>
+      <p style="color: #A8C3B0; margin-bottom: 20px; font-size: 14px;">Then click below to submit your screenshot and reference number:</p>
+      <a href="https://docs.google.com/forms/d/e/1FAIpQLSf7Q2f6pAx0dYAWF05xAwkz6o96DioQ4bTfKsDYZUzIV02rAA/viewform?usp=publish-editor" class="gcash-btn" target="_blank">CLICK TO SUBMIT PAYMENT PROOF HERE</a>
+      <p style="color: #A8C3B0; margin-top: 16px; font-size: 14px;">We'll verify and email your files within 10 minutes</p>
     </div>
 
     <div class="footer">
